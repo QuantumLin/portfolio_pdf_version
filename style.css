@@ -115,7 +115,7 @@ h3 {
 header {
   position: relative;
   min-height: 38mm;
-  margin-bottom: 18mm;
+  margin-bottom: 10mm;
   padding-top: 7mm;
   padding-right: 40mm;
 }
@@ -154,7 +154,8 @@ header .label {
 
 /* ===== Timeline ===== */
 .timeline {
-  margin-bottom: 18mm;
+  margin-top: auto;
+  margin-bottom: 20mm;
 }
 
 .row {
