@@ -1,7 +1,7 @@
 /* ===== Farben (hier zentral ändern) ===== */
 :root {
-  --hintergrund: #0f0d1a;
-  --flaeche: #1a162e;
+  --hintergrund: #171426;
+  --flaeche: #231e3b;
   --lila: #7c5cff;
   --mint: #00c9a7;
   --mint-hell: #00e5b8;
@@ -49,8 +49,8 @@ body {
   overflow: hidden;
   break-after: page;
   background:
-    radial-gradient(ellipse 60% 32% at 100% 0%, rgba(124, 92, 255, .38), transparent 70%),
-    radial-gradient(ellipse 55% 30% at 0% 100%, rgba(0, 201, 167, .20), transparent 70%),
+    radial-gradient(ellipse 60% 32% at 100% 0%, rgba(124, 92, 255, .20), transparent 70%),
+    radial-gradient(ellipse 55% 30% at 0% 100%, rgba(0, 201, 167, .11), transparent 70%),
     linear-gradient(165deg, var(--hintergrund) 35%, var(--flaeche));
 }
 
@@ -94,8 +94,8 @@ h2 {
 h2::after {
   content: "";
   flex: 1;
-  height: 1px;
-  background: linear-gradient(to right, #55458f, transparent);
+  height: 1.5px;
+  background: linear-gradient(to right, rgba(124, 92, 255, .75), rgba(124, 92, 255, .15) 75%, transparent);
 }
 
 h3 {
@@ -350,9 +350,9 @@ header .label {
 }
 
 .project-divider {
-  height: 1px;
+  height: 1.5px;
   border: 0;
-  background: linear-gradient(90deg, transparent, rgba(124, 92, 255, .35) 20%, rgba(0, 201, 167, .25) 80%, transparent);
+  background: linear-gradient(90deg, transparent, rgba(124, 92, 255, .6) 15%, rgba(0, 201, 167, .45) 85%, transparent);
 }
 
 /* ===== Fußblock ===== */
