@@ -255,7 +255,7 @@ header .label {
 
 .project-meta {
   display: flex;
-  align-items: baseline;
+  align-items: center;
   gap: 3mm;
   margin-bottom: 1.5mm;
 }
@@ -266,12 +266,11 @@ header .label {
   color: var(--mint-hell);
 }
 
-.project-context {
-  font-size: 7.5pt;
-  font-weight: 500;
-  letter-spacing: .08em;
-  text-transform: uppercase;
-  color: #9c95bd;
+.project-link {
+  color: var(--mint-hell);
+  text-decoration: none;
+  border-bottom: 1px solid rgba(0, 229, 184, .35);
+  padding-bottom: .2mm;
 }
 
 .project h3 {
@@ -290,6 +289,7 @@ header .label {
   line-height: 1.5;
 }
 
+.project-desc b,
 .project-role b {
   font-weight: 600;
   color: #faf9f6;
@@ -347,6 +347,22 @@ header .label {
 .project-media.multi .project-img:first-child {
   grid-column: 1 / -1;
   height: 48mm;
+}
+
+img.project-img {
+  display: block;
+  border: 1px solid rgba(255, 255, 255, .12);
+  box-shadow: 0 2mm 6mm rgba(0, 0, 0, .35);
+}
+
+.project-media.pair {
+  width: 82mm;
+  justify-self: end;
+  gap: 3mm;
+}
+
+.project-media.pair .project-img {
+  height: auto;
 }
 
 .project-divider {
