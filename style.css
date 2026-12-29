@@ -1,0 +1,326 @@
+/* ===== Farben (hier zentral ändern) ===== */
+:root {
+  --hintergrund: #0f0d1a;
+  --flaeche: #1a162e;
+  --lila: #7c5cff;
+  --mint: #00c9a7;
+  --mint-hell: #00e5b8;
+  --pink: #ec4899;
+  --text: #c8c3e0;
+  --weiss: #ffffff;
+}
+
+/* ===== Schriften ===== */
+@font-face { font-family: Outfit; font-weight: 600; src: url("assets/fonts/outfit-600.ttf"); }
+@font-face { font-family: GoogleSans; font-weight: 400; src: url("assets/fonts/google-sans-400.ttf"); }
+@font-face { font-family: GoogleSans; font-weight: 500; src: url("assets/fonts/google-sans-500.ttf"); }
+@font-face { font-family: GoogleSans; font-weight: 600; src: url("assets/fonts/google-sans-600.ttf"); }
+
+/* ===== Grundlagen ===== */
+@page {
+  size: A4;
+  margin: 0;
+}
+
+* {
+  box-sizing: border-box;
+  margin: 0;
+  padding: 0;
+}
+
+html {
+  -webkit-print-color-adjust: exact;
+  print-color-adjust: exact;
+}
+
+body {
+  font: 400 10.5pt/1.6 GoogleSans, sans-serif;
+  color: var(--text);
+}
+
+/* ===== Seite ===== */
+.page {
+  position: relative;
+  display: flex;
+  flex-direction: column;
+  width: 210mm;
+  height: 296.8mm;
+  padding: 16mm 18mm 12mm;
+  overflow: hidden;
+  break-after: page;
+  background:
+    radial-gradient(ellipse 60% 32% at 100% 0%, rgba(124, 92, 255, .38), transparent 70%),
+    radial-gradient(ellipse 55% 30% at 0% 100%, rgba(0, 201, 167, .20), transparent 70%),
+    linear-gradient(165deg, var(--hintergrund) 35%, var(--flaeche));
+}
+
+.page:last-child {
+  break-after: auto;
+}
+
+/* Vorschau im Browser (gilt nicht für das PDF) */
+@media screen {
+  body { background: #333; }
+  .page { margin: 10mm auto; }
+}
+
+/* ===== Sterne ===== */
+.star { position: absolute; }
+.star-1 { width: 5mm; top: 13mm; right: 78mm; }
+.star-2 { width: 3mm; top: 70mm; right: 10mm; }
+
+/* ===== Überschriften ===== */
+h1, h2, h3 {
+  font-family: Outfit, sans-serif;
+  font-weight: 600;
+  line-height: 1.1;
+  color: var(--weiss);
+}
+
+h1 {
+  font-size: 42pt;
+  letter-spacing: -.015em;
+}
+
+h2 {
+  display: flex;
+  align-items: center;
+  gap: 4mm;
+  margin-bottom: 4mm;
+  font-size: 19pt;
+}
+
+/* Linie neben jeder Abschnittsüberschrift */
+h2::after {
+  content: "";
+  flex: 1;
+  height: 1px;
+  background: linear-gradient(to right, #55458f, transparent);
+}
+
+h3 {
+  margin: 1mm 0 1.5mm;
+  font-size: 12.5pt;
+}
+
+.label {
+  font-size: 7pt;
+  font-weight: 600;
+  letter-spacing: .2em;
+  text-transform: uppercase;
+  color: var(--mint-hell);
+}
+
+/* ===== Kopfbereich ===== */
+header {
+  position: relative;
+  min-height: 38mm;
+  margin-bottom: 18mm;
+  padding-top: 7mm;
+  padding-right: 40mm;
+}
+
+header .label {
+  margin-bottom: 3mm;
+  font-size: 11pt;
+}
+
+.subtitle {
+  max-width: 120mm;
+  margin-top: 3mm;
+  font-size: 13pt;
+}
+
+.avatar-splash {
+  position: absolute;
+  top: -9mm;
+  right: -7mm;
+  width: 72mm;
+  height: 72mm;
+  z-index: 0;
+  pointer-events: none;
+}
+
+.avatar {
+  position: absolute;
+  top: -1mm;
+  right: 6mm;
+  z-index: 1;
+  width: 52mm;
+  height: 50mm;
+  object-fit: contain;
+  filter: drop-shadow(0 2mm 4mm rgba(15, 13, 26, .45));
+}
+
+/* ===== Timeline ===== */
+.timeline {
+  margin-bottom: 18mm;
+}
+
+.row {
+  display: grid;
+  grid-template-columns: 30mm 6mm 1fr;
+  column-gap: 2mm;
+}
+
+.row p {
+  padding-bottom: 10mm;
+  font-size: 11pt;
+}
+
+.row:last-of-type p { padding-bottom: 0; }
+
+.row b {
+  font-weight: 600;
+  color: #faf9f6;
+}
+
+.year {
+  font-size: 9pt;
+  font-weight: 600;
+  color: var(--mint-hell);
+}
+
+.dot { position: relative; }
+
+.dot::before {
+  content: "";
+  position: absolute;
+  top: 1.4mm;
+  left: 1.6mm;
+  width: 2.4mm;
+  height: 2.4mm;
+  border-radius: 50%;
+  background: var(--lila);
+  box-shadow: 0 0 0 1mm rgba(124, 92, 255, .22);
+}
+
+.dot::after {
+  content: "";
+  position: absolute;
+  top: 5.4mm;
+  bottom: -.2mm;
+  left: 2.7mm;
+  width: 1px;
+  background: #3d3466;
+}
+
+.row:last-of-type .dot::after { display: none; }
+
+/* ===== About me ===== */
+.about p { font-size: 11.5pt; }
+.about p + p { margin-top: 3mm; }
+
+.about .lead {
+  margin-bottom: 3mm;
+  font-family: Outfit, sans-serif;
+  font-size: 15pt;
+  line-height: 1.35;
+  color: #fbcfe8;
+}
+
+.tech-icons {
+  display: flex;
+  align-items: center;
+  gap: 5mm;
+  margin-top: 3.5mm;
+}
+
+.tech-icons img {
+  height: 6mm;
+  width: auto;
+}
+
+/* ===== Tags ===== */
+.tags {
+  display: flex;
+  flex-wrap: wrap;
+  gap: 1.8mm;
+  margin-top: 4mm;
+}
+
+.tags span {
+  padding: .6mm 2.8mm;
+  border: 1px solid rgba(236, 72, 153, .4);
+  border-radius: 9mm;
+  background: rgba(236, 72, 153, .1);
+  font-size: 7.5pt;
+  font-weight: 500;
+  color: #fce7f3;
+}
+
+/* ===== Projekte ===== */
+.grid {
+  display: grid;
+  grid-template-columns: 1fr 1fr;
+  gap: 5mm;
+}
+
+.card {
+  display: flex;
+  flex-direction: column;
+  overflow: hidden;
+  border: 1.5px solid rgba(124, 92, 255, .45);
+  border-radius: 4.5mm;
+  background: rgba(14, 12, 26, .85);
+  box-shadow: 0 3mm 8mm rgba(124, 92, 255, .14);
+}
+
+.project-image {
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  width: 100%;
+  height: 72mm;
+  object-fit: cover;
+  border-bottom: 2px solid var(--lila);
+  border-image: linear-gradient(120deg, var(--flaeche), var(--lila) 55%, var(--mint)) 1;
+  background: repeating-linear-gradient(-45deg, rgba(124, 92, 255, .16) 0 1px, transparent 1px 7px), #221d3c;
+  font-size: 7pt;
+  letter-spacing: .2em;
+  text-transform: uppercase;
+  color: #a99cf0;
+}
+
+.card-body { padding: 5mm; }
+.card-body p { font-size: 9pt; }
+.card-body .tags { margin-top: 3mm; }
+
+.card-body .tags span {
+  border-color: rgba(124, 92, 255, .4);
+  border-radius: 1.5mm;
+  background: var(--flaeche);
+  color: #faf9f6;
+}
+
+/* ===== Fußblock ===== */
+footer { margin-top: auto; }
+
+footer hr {
+  height: 2px;
+  margin: 0 -13mm 5mm;
+  border: 0;
+  background: linear-gradient(90deg, transparent, rgba(124, 92, 255, .6) 20%, rgba(0, 201, 167, .45) 80%, transparent);
+}
+
+.links {
+  display: flex;
+  flex-wrap: wrap;
+  justify-content: center;
+  gap: 3mm 9mm;
+  font-size: 8.5pt;
+}
+
+.links a {
+  display: flex;
+  align-items: center;
+  gap: 2mm;
+  color: #faf9f6;
+  text-decoration: none;
+}
+
+.links img {
+  width: 3.8mm;
+  height: 3.8mm;
+  object-fit: contain;
+}
