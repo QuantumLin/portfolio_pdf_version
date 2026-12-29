@@ -363,6 +363,7 @@ header .label {
 
 img.project-img {
   display: block;
+  height: auto;
   border: 1px solid rgba(255, 255, 255, .12);
   box-shadow: 0 2mm 6mm rgba(0, 0, 0, .35);
 }
@@ -371,10 +372,6 @@ img.project-img {
   width: 82mm;
   justify-self: end;
   gap: 3mm;
-}
-
-.project-media.pair .project-img {
-  height: auto;
 }
 
 /* ===== Fußblock ===== */
