@@ -242,7 +242,7 @@ header .label {
 .project-list {
   flex: 1;
   display: grid;
-  grid-template-rows: 1fr auto 1fr;
+  grid-template-rows: 1fr 1fr;
   align-items: center;
 }
 
@@ -251,6 +251,18 @@ header .label {
   grid-template-columns: 1fr 88mm;
   gap: 8mm;
   align-items: center;
+}
+
+.project.reverse {
+  grid-template-columns: 88mm 1fr;
+}
+
+.project.reverse .project-media {
+  order: -1;
+}
+
+.project.reverse .project-media.pair {
+  justify-self: start;
 }
 
 .project-meta {
@@ -365,12 +377,6 @@ img.project-img {
   height: auto;
 }
 
-.project-divider {
-  height: 1.5px;
-  border: 0;
-  background: linear-gradient(90deg, transparent, rgba(124, 92, 255, .6) 15%, rgba(0, 201, 167, .45) 85%, transparent);
-}
-
 /* ===== Fußblock ===== */
 footer { margin-top: auto; }
 
@@ -378,7 +384,7 @@ footer hr {
   height: 2px;
   margin: 0 -13mm 5mm;
   border: 0;
-  background: linear-gradient(90deg, transparent, rgba(124, 92, 255, .6) 20%, rgba(0, 201, 167, .45) 80%, transparent);
+  background: linear-gradient(90deg, var(--lila), var(--mint));
 }
 
 .links {
