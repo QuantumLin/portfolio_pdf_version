@@ -366,10 +366,30 @@ img.project-img {
   box-shadow: 0 2mm 6mm rgba(0, 0, 0, .35);
 }
 
+.project-split {
+  display: grid;
+  grid-template-columns: 1fr 102mm;
+  gap: 8mm;
+  align-items: center;
+  margin-top: 3mm;
+}
+
+.project-split-text .project-role:first-child {
+  margin-top: 0;
+}
+
+.project-split-text .project-role + .project-role {
+  margin-top: 5mm;
+}
+
+.project-split-text .project-tech {
+  gap: 3mm 5mm;
+  margin-top: 6mm;
+}
+
 .project-media.pair {
-  width: 94mm;
-  margin: 0 auto;
-  gap: 4mm;
+  width: 100%;
+  gap: 6mm;
 }
 
 /* ===== Fußblock ===== */
