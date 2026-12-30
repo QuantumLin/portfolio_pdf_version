@@ -155,7 +155,7 @@ header .label {
 /* ===== About ===== */
 .about {
   margin-top: auto;
-  margin-bottom: 14mm;
+  margin-bottom: 20mm;
 }
 
 .about p {
@@ -186,10 +186,6 @@ header .label {
 }
 
 /* ===== Tech Stack ===== */
-.stack {
-  margin-bottom: 14mm;
-}
-
 .stack-list {
   display: grid;
   gap: 3mm;
@@ -211,41 +207,6 @@ header .label {
 .stack-items {
   font-size: 10.5pt;
   color: #faf9f6;
-}
-
-/* ===== Selected Projects ===== */
-.overview-list {
-  display: grid;
-  gap: 3.5mm;
-}
-
-.overview-row {
-  display: grid;
-  grid-template-columns: 9mm 1fr auto;
-  column-gap: 3mm;
-  align-items: baseline;
-}
-
-.overview-num {
-  font-size: 9pt;
-  font-weight: 600;
-  color: var(--mint-hell);
-}
-
-.overview-row p {
-  font-size: 10.5pt;
-}
-
-.overview-row b {
-  font-weight: 600;
-  color: #faf9f6;
-}
-
-.overview-meta {
-  font-size: 8.5pt;
-  font-weight: 500;
-  color: #9c95bd;
-  white-space: nowrap;
 }
 
 /* ===== Projekte ===== */
