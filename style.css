@@ -263,6 +263,13 @@ header .label {
   gap: 8mm;
 }
 
+.project.side {
+  display: grid;
+  grid-template-columns: 1fr 96mm;
+  gap: 8mm;
+  align-items: center;
+}
+
 .project-meta {
   display: flex;
   align-items: center;
