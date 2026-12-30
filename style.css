@@ -186,6 +186,12 @@ header .label {
 }
 
 /* ===== Tech Stack ===== */
+.stack-note {
+  margin-bottom: 4mm;
+  font-size: 9.5pt;
+  color: #a6a0c4;
+}
+
 .stack-list {
   display: grid;
   gap: 3mm;
