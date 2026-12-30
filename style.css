@@ -241,28 +241,15 @@ header .label {
 
 .project-list {
   flex: 1;
-  display: grid;
-  grid-template-rows: 1fr 1fr;
-  align-items: center;
+  display: flex;
+  flex-direction: column;
+  justify-content: center;
 }
 
 .project {
-  display: grid;
-  grid-template-columns: 1fr 88mm;
-  gap: 8mm;
-  align-items: center;
-}
-
-.project.reverse {
-  grid-template-columns: 88mm 1fr;
-}
-
-.project.reverse .project-media {
-  order: -1;
-}
-
-.project.reverse .project-media.pair {
-  justify-self: start;
+  display: flex;
+  flex-direction: column;
+  gap: 9mm;
 }
 
 .project-meta {
@@ -273,7 +260,7 @@ header .label {
 }
 
 .project-year {
-  font-size: 9pt;
+  font-size: 9.5pt;
   font-weight: 600;
   color: var(--mint-hell);
 }
@@ -286,19 +273,19 @@ header .label {
 }
 
 .project h3 {
-  margin: 0 0 3mm;
-  font-size: 16.5pt;
+  margin: 0 0 4mm;
+  font-size: 21pt;
 }
 
 .project-desc {
-  font-size: 10pt;
-  line-height: 1.55;
+  font-size: 11pt;
+  line-height: 1.6;
 }
 
 .project-role {
-  margin-top: 2.5mm;
-  font-size: 9.5pt;
-  line-height: 1.5;
+  margin-top: 3mm;
+  font-size: 10.5pt;
+  line-height: 1.55;
 }
 
 .project-desc b,
@@ -310,27 +297,27 @@ header .label {
 .project-tech {
   display: flex;
   flex-wrap: wrap;
-  gap: 2.5mm 4.5mm;
-  margin-top: 4mm;
+  gap: 3mm 6mm;
+  margin-top: 5mm;
 }
 
 .project-tech span {
   display: inline-flex;
   align-items: center;
-  gap: 1.6mm;
-  font-size: 8.5pt;
+  gap: 2mm;
+  font-size: 9.5pt;
   font-weight: 500;
   color: #faf9f6;
 }
 
 .project-tech img {
-  height: 4mm;
+  height: 4.8mm;
   width: auto;
 }
 
 .project-media {
   display: grid;
-  gap: 2.5mm;
+  gap: 4mm;
 }
 
 .project-media.multi {
@@ -342,7 +329,7 @@ header .label {
   align-items: center;
   justify-content: center;
   width: 100%;
-  height: 64mm;
+  height: 90mm;
   border-radius: 3mm;
   object-fit: cover;
   background: rgba(124, 92, 255, .10);
@@ -353,12 +340,12 @@ header .label {
 }
 
 .project-media.multi .project-img {
-  height: 27mm;
+  height: 45mm;
 }
 
 .project-media.multi .project-img:first-child {
   grid-column: 1 / -1;
-  height: 48mm;
+  height: 80mm;
 }
 
 img.project-img {
@@ -369,9 +356,9 @@ img.project-img {
 }
 
 .project-media.pair {
-  width: 82mm;
-  justify-self: end;
-  gap: 3mm;
+  width: 100mm;
+  margin: 0 auto;
+  gap: 4mm;
 }
 
 /* ===== Fußblock ===== */
