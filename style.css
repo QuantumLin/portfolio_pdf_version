@@ -260,7 +260,7 @@ header .label {
 .project {
   display: flex;
   flex-direction: column;
-  gap: 9mm;
+  gap: 8mm;
 }
 
 .project-meta {
@@ -289,8 +289,8 @@ header .label {
 }
 
 .project-desc {
-  font-size: 11pt;
-  line-height: 1.6;
+  font-size: 10.5pt;
+  line-height: 1.55;
 }
 
 .project-role {
@@ -367,7 +367,7 @@ img.project-img {
 }
 
 .project-media.pair {
-  width: 100mm;
+  width: 94mm;
   margin: 0 auto;
   gap: 4mm;
 }
