@@ -66,8 +66,8 @@ body {
 
 /* ===== Sterne ===== */
 .star { position: absolute; }
-.star-1 { width: 5mm; top: 13mm; right: 78mm; }
-.star-2 { width: 3mm; top: 70mm; right: 10mm; }
+.star-1 { width: 5mm; top: 37mm; right: 78mm; }
+.star-2 { width: 3mm; top: 94mm; right: 10mm; }
 
 /* ===== Überschriften ===== */
 h1, h2, h3 {
@@ -115,7 +115,8 @@ h3 {
 header {
   position: relative;
   min-height: 38mm;
-  margin-bottom: 10mm;
+  margin-top: auto;
+  margin-bottom: 14mm;
   padding-top: 7mm;
   padding-right: 40mm;
 }
@@ -152,10 +153,33 @@ header .label {
   filter: drop-shadow(0 2mm 4mm rgba(15, 13, 26, .45));
 }
 
+/* ===== Links (Cover) ===== */
+.cover-links {
+  display: flex;
+  flex-direction: column;
+  gap: 3mm;
+  margin-bottom: 18mm;
+}
+
+.cover-links a {
+  display: inline-flex;
+  align-items: center;
+  gap: 2.8mm;
+  width: fit-content;
+  font-size: 10pt;
+  color: #faf9f6;
+  text-decoration: none;
+}
+
+.cover-links img {
+  width: 4.2mm;
+  height: 4.2mm;
+  object-fit: contain;
+}
+
 /* ===== About ===== */
 .about {
-  margin-top: auto;
-  margin-bottom: 20mm;
+  margin-bottom: 18mm;
 }
 
 .about p {
@@ -168,7 +192,7 @@ header .label {
 }
 
 .about .about-note {
-  margin-top: 3mm;
+  margin-top: 4.5mm;
   font-size: 9.5pt;
   color: #a6a0c4;
 }
@@ -177,7 +201,7 @@ header .label {
   display: flex;
   align-items: center;
   gap: 5mm;
-  margin-top: 3mm;
+  margin-top: 3.5mm;
 }
 
 .tech-icons img {
@@ -186,15 +210,19 @@ header .label {
 }
 
 /* ===== Tech Stack ===== */
+.stack {
+  margin-bottom: auto;
+}
+
 .stack-note {
-  margin-bottom: 4mm;
+  margin-bottom: 4.5mm;
   font-size: 9.5pt;
   color: #a6a0c4;
 }
 
 .stack-list {
   display: grid;
-  gap: 3mm;
+  gap: 3.5mm;
 }
 
 .stack-row {
