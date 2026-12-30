@@ -152,84 +152,100 @@ header .label {
   filter: drop-shadow(0 2mm 4mm rgba(15, 13, 26, .45));
 }
 
-/* ===== Timeline ===== */
-.timeline {
+/* ===== About ===== */
+.about {
   margin-top: auto;
-  margin-bottom: 20mm;
+  margin-bottom: 14mm;
 }
 
-.row {
-  display: grid;
-  grid-template-columns: 30mm 6mm 1fr;
-  column-gap: 2mm;
-}
-
-.row p {
-  padding-bottom: 10mm;
+.about p {
   font-size: 11pt;
 }
 
-.row:last-of-type p { padding-bottom: 0; }
-
-.row b {
+.about b {
   font-weight: 600;
   color: #faf9f6;
 }
 
-.year {
-  font-size: 9pt;
-  font-weight: 600;
-  color: var(--mint-hell);
-}
-
-.dot { position: relative; }
-
-.dot::before {
-  content: "";
-  position: absolute;
-  top: 1.4mm;
-  left: 1.6mm;
-  width: 2.4mm;
-  height: 2.4mm;
-  border-radius: 50%;
-  background: var(--lila);
-  box-shadow: 0 0 0 1mm rgba(124, 92, 255, .22);
-}
-
-.dot::after {
-  content: "";
-  position: absolute;
-  top: 5.4mm;
-  bottom: -.2mm;
-  left: 2.7mm;
-  width: 1px;
-  background: #3d3466;
-}
-
-.row:last-of-type .dot::after { display: none; }
-
-/* ===== About me ===== */
-.about p { font-size: 11.5pt; }
-.about p + p { margin-top: 3mm; }
-
-.about .lead {
-  margin-bottom: 3mm;
-  font-family: Outfit, sans-serif;
-  font-size: 15pt;
-  line-height: 1.35;
-  color: #fbcfe8;
+.about .about-note {
+  margin-top: 3mm;
+  font-size: 9.5pt;
+  color: #a6a0c4;
 }
 
 .tech-icons {
   display: flex;
   align-items: center;
   gap: 5mm;
-  margin-top: 3.5mm;
+  margin-top: 3mm;
 }
 
 .tech-icons img {
-  height: 6mm;
+  height: 5.5mm;
   width: auto;
+}
+
+/* ===== Tech Stack ===== */
+.stack {
+  margin-bottom: 14mm;
+}
+
+.stack-list {
+  display: grid;
+  gap: 3mm;
+}
+
+.stack-row {
+  display: grid;
+  grid-template-columns: 36mm 1fr;
+  column-gap: 4mm;
+  align-items: baseline;
+}
+
+.stack-cat {
+  font-size: 9pt;
+  font-weight: 600;
+  color: var(--mint-hell);
+}
+
+.stack-items {
+  font-size: 10.5pt;
+  color: #faf9f6;
+}
+
+/* ===== Selected Projects ===== */
+.overview-list {
+  display: grid;
+  gap: 3.5mm;
+}
+
+.overview-row {
+  display: grid;
+  grid-template-columns: 9mm 1fr auto;
+  column-gap: 3mm;
+  align-items: baseline;
+}
+
+.overview-num {
+  font-size: 9pt;
+  font-weight: 600;
+  color: var(--mint-hell);
+}
+
+.overview-row p {
+  font-size: 10.5pt;
+}
+
+.overview-row b {
+  font-weight: 600;
+  color: #faf9f6;
+}
+
+.overview-meta {
+  font-size: 8.5pt;
+  font-weight: 500;
+  color: #9c95bd;
+  white-space: nowrap;
 }
 
 /* ===== Projekte ===== */
