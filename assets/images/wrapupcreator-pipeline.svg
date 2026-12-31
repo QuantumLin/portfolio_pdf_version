@@ -1,0 +1,62 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 272 376" font-family="'Segoe UI', system-ui, -apple-system, sans-serif">
+  <defs>
+    <filter id="card-shadow" x="-10%" y="-15%" width="120%" height="140%">
+      <feDropShadow dx="0" dy="3" stdDeviation="3" flood-color="#000000" flood-opacity="0.38"/>
+    </filter>
+    <filter id="arrow-shadow" x="-25%" y="-25%" width="150%" height="160%">
+      <feDropShadow dx="0" dy="1.5" stdDeviation="1.2" flood-color="#000000" flood-opacity="0.35"/>
+    </filter>
+  </defs>
+
+  <!-- Step 01: Select -->
+  <rect x="8" y="8" width="256" height="52" fill="#ffffff" filter="url(#card-shadow)"/>
+  <text x="26" y="39" text-anchor="middle" fill="#0b9839" font-size="13.5" font-weight="700">01</text>
+  <line x1="44" y1="18" x2="44" y2="50" stroke="#e5e7eb" stroke-width="1"/>
+  <text x="56" y="29" fill="#7030a0" font-size="13.5" font-weight="700">Select</text>
+  <text x="254" y="29" text-anchor="end" fill="#6b7280" font-size="9.5">Angular UI</text>
+  <text x="56" y="45" fill="#444850" font-size="10.5" font-weight="500">Filter &amp; batch tickets</text>
+
+  <!-- Arrow 1 -> 2 -->
+  <polygon points="132,63.5 140,63.5 140,72.5 145,72.5 136,80.5 127,72.5 132,72.5" fill="#84cb9b" filter="url(#arrow-shadow)"/>
+
+  <!-- Step 02: Fetch -->
+  <rect x="8" y="84" width="256" height="52" fill="#ffffff" filter="url(#card-shadow)"/>
+  <text x="26" y="115" text-anchor="middle" fill="#0b9839" font-size="13.5" font-weight="700">02</text>
+  <line x1="44" y1="94" x2="44" y2="126" stroke="#e5e7eb" stroke-width="1"/>
+  <text x="56" y="105" fill="#7030a0" font-size="13.5" font-weight="700">Fetch</text>
+  <text x="254" y="105" text-anchor="end" fill="#6b7280" font-size="9.5">Ticket system</text>
+  <text x="56" y="121" fill="#444850" font-size="10.5" font-weight="500">Pull ticket threads</text>
+
+  <!-- Arrow 2 -> 3 -->
+  <polygon points="132,139.5 140,139.5 140,148.5 145,148.5 136,156.5 127,148.5 132,148.5" fill="#84cb9b" filter="url(#arrow-shadow)"/>
+
+  <!-- Step 03: Summarize -->
+  <rect x="8" y="160" width="256" height="52" fill="#ffffff" filter="url(#card-shadow)"/>
+  <text x="26" y="191" text-anchor="middle" fill="#0b9839" font-size="13.5" font-weight="700">03</text>
+  <line x1="44" y1="170" x2="44" y2="202" stroke="#e5e7eb" stroke-width="1"/>
+  <text x="56" y="181" fill="#7030a0" font-size="13.5" font-weight="700">Summarize</text>
+  <text x="254" y="181" text-anchor="end" fill="#6b7280" font-size="9.5">OpenAI API</text>
+  <text x="56" y="197" fill="#444850" font-size="10.5" font-weight="500">Generate structured wrap-up</text>
+
+  <!-- Arrow 3 -> 4 -->
+  <polygon points="132,215.5 140,215.5 140,224.5 145,224.5 136,232.5 127,224.5 132,224.5" fill="#84cb9b" filter="url(#arrow-shadow)"/>
+
+  <!-- Step 04: Review -->
+  <rect x="8" y="236" width="256" height="52" fill="#ffffff" filter="url(#card-shadow)"/>
+  <text x="26" y="267" text-anchor="middle" fill="#0b9839" font-size="13.5" font-weight="700">04</text>
+  <line x1="44" y1="246" x2="44" y2="278" stroke="#e5e7eb" stroke-width="1"/>
+  <text x="56" y="257" fill="#7030a0" font-size="13.5" font-weight="700">Review</text>
+  <text x="254" y="257" text-anchor="end" fill="#6b7280" font-size="9.5">Staff approval</text>
+  <text x="56" y="273" fill="#444850" font-size="10.5" font-weight="500">Human verification</text>
+
+  <!-- Arrow 4 -> 5 -->
+  <polygon points="132,291.5 140,291.5 140,300.5 145,300.5 136,308.5 127,300.5 132,300.5" fill="#84cb9b" filter="url(#arrow-shadow)"/>
+
+  <!-- Step 05: Store -->
+  <rect x="8" y="312" width="256" height="52" fill="#ffffff" filter="url(#card-shadow)"/>
+  <text x="26" y="343" text-anchor="middle" fill="#0b9839" font-size="13.5" font-weight="700">05</text>
+  <line x1="44" y1="322" x2="44" y2="354" stroke="#e5e7eb" stroke-width="1"/>
+  <text x="56" y="333" fill="#7030a0" font-size="13.5" font-weight="700">Store</text>
+  <text x="254" y="333" text-anchor="end" fill="#6b7280" font-size="9.5">Ticket system</text>
+  <text x="56" y="349" fill="#444850" font-size="10.5" font-weight="500">Write back approved summary</text>
+</svg>
