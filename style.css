@@ -406,15 +406,15 @@ footer hr {
   height: 2px;
   margin: 0 -13mm 5mm;
   border: 0;
-  background: linear-gradient(90deg, var(--lila), var(--mint));
+  background: linear-gradient(90deg, transparent, rgba(124, 92, 255, .85) 12%, rgba(124, 92, 255, .85) 88%, transparent);
 }
 
 .links {
   display: flex;
   flex-wrap: wrap;
   justify-content: center;
-  gap: 3mm 9mm;
-  font-size: 8.5pt;
+  gap: 2.5mm 7mm;
+  font-size: 10.5pt;
 }
 
 .links a {
@@ -426,7 +426,7 @@ footer hr {
 }
 
 .links img {
-  width: 3.8mm;
-  height: 3.8mm;
+  width: 4.2mm;
+  height: 4.2mm;
   object-fit: contain;
 }
