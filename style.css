@@ -1,22 +1,21 @@
-/* ===== Farben (hier zentral ändern) ===== */
+/* ===== Colors ===== */
 :root {
-  --hintergrund: #171426;
-  --flaeche: #231e3b;
-  --lila: #7c5cff;
-  --mint: #00c9a7;
-  --mint-hell: #00e5b8;
-  --pink: #ec4899;
+  --bg: #171426;
+  --surface: #231e3b;
+  --accent: #00e5b8;
   --text: #c8c3e0;
-  --weiss: #ffffff;
+  --text-strong: #faf9f6;
+  --text-muted: #a6a0c4;
+  --white: #ffffff;
 }
 
-/* ===== Schriften ===== */
+/* ===== Fonts ===== */
 @font-face { font-family: Outfit; font-weight: 600; src: url("assets/fonts/outfit-600.ttf"); }
 @font-face { font-family: GoogleSans; font-weight: 400; src: url("assets/fonts/google-sans-400.ttf"); }
 @font-face { font-family: GoogleSans; font-weight: 500; src: url("assets/fonts/google-sans-500.ttf"); }
 @font-face { font-family: GoogleSans; font-weight: 600; src: url("assets/fonts/google-sans-600.ttf"); }
 
-/* ===== Grundlagen ===== */
+/* ===== Base ===== */
 @page {
   size: A4;
   margin: 0;
@@ -38,7 +37,7 @@ body {
   color: var(--text);
 }
 
-/* ===== Seite ===== */
+/* ===== Page ===== */
 .page {
   position: relative;
   display: flex;
@@ -51,30 +50,30 @@ body {
   background:
     radial-gradient(ellipse 60% 32% at 100% 0%, rgba(124, 92, 255, .20), transparent 70%),
     radial-gradient(ellipse 55% 30% at 0% 100%, rgba(0, 201, 167, .11), transparent 70%),
-    linear-gradient(165deg, var(--hintergrund) 35%, var(--flaeche));
+    linear-gradient(165deg, var(--bg) 35%, var(--surface));
 }
 
 .page:last-child {
   break-after: auto;
 }
 
-/* Vorschau im Browser (gilt nicht für das PDF) */
+/* Browser preview only (ignored when printing to PDF) */
 @media screen {
   body { background: #333; }
   .page { margin: 10mm auto; }
 }
 
-/* ===== Sterne ===== */
+/* ===== Decorative Stars ===== */
 .star { position: absolute; }
 .star-1 { width: 5mm; top: 37mm; right: 78mm; }
 .star-2 { width: 3mm; top: 94mm; right: 10mm; }
 
-/* ===== Überschriften ===== */
+/* ===== Headings ===== */
 h1, h2, h3 {
   font-family: Outfit, sans-serif;
   font-weight: 600;
   line-height: 1.1;
-  color: var(--weiss);
+  color: var(--white);
 }
 
 h1 {
@@ -90,7 +89,7 @@ h2 {
   font-size: 19pt;
 }
 
-/* Linie neben jeder Abschnittsüberschrift */
+/* Accent line beside each section heading */
 h2::after {
   content: "";
   flex: 1;
@@ -99,19 +98,20 @@ h2::after {
 }
 
 h3 {
-  margin: 1mm 0 1.5mm;
-  font-size: 12.5pt;
+  margin: 0 0 4mm;
+  font-size: 21pt;
 }
 
 .label {
-  font-size: 7pt;
+  margin-bottom: 3mm;
+  font-size: 11pt;
   font-weight: 600;
   letter-spacing: .2em;
   text-transform: uppercase;
-  color: var(--mint-hell);
+  color: var(--accent);
 }
 
-/* ===== Kopfbereich ===== */
+/* ===== Header ===== */
 header {
   position: relative;
   min-height: 38mm;
@@ -119,11 +119,6 @@ header {
   margin-bottom: 14mm;
   padding-top: 7mm;
   padding-right: 40mm;
-}
-
-header .label {
-  margin-bottom: 3mm;
-  font-size: 11pt;
 }
 
 .subtitle {
@@ -153,7 +148,7 @@ header .label {
   filter: drop-shadow(0 2mm 4mm rgba(15, 13, 26, .45));
 }
 
-/* ===== Links (Cover) ===== */
+/* ===== Cover Links ===== */
 .cover-links {
   display: flex;
   flex-direction: column;
@@ -167,7 +162,7 @@ header .label {
   gap: 2.8mm;
   width: fit-content;
   font-size: 10pt;
-  color: #faf9f6;
+  color: var(--text-strong);
   text-decoration: none;
 }
 
@@ -188,13 +183,13 @@ header .label {
 
 .about b {
   font-weight: 600;
-  color: #faf9f6;
+  color: var(--text-strong);
 }
 
 .about .about-note {
   margin-top: 4.5mm;
   font-size: 9.5pt;
-  color: #a6a0c4;
+  color: var(--text-muted);
 }
 
 .tech-icons {
@@ -217,7 +212,7 @@ header .label {
 .stack-note {
   margin-bottom: 4.5mm;
   font-size: 9.5pt;
-  color: #a6a0c4;
+  color: var(--text-muted);
 }
 
 .stack-list {
@@ -235,15 +230,15 @@ header .label {
 .stack-cat {
   font-size: 9pt;
   font-weight: 600;
-  color: var(--mint-hell);
+  color: var(--accent);
 }
 
 .stack-items {
   font-size: 10.5pt;
-  color: #faf9f6;
+  color: var(--text-strong);
 }
 
-/* ===== Projekte ===== */
+/* ===== Projects ===== */
 .projects-section {
   flex: 1;
   display: flex;
@@ -274,46 +269,35 @@ header .label {
   grid-template-columns: 1fr 78mm;
 }
 
-.project-meta {
-  display: flex;
-  align-items: center;
-  gap: 3mm;
-  margin-bottom: 1.5mm;
-}
-
 .project-year {
+  display: block;
+  margin-bottom: 1.5mm;
   font-size: 9.5pt;
   font-weight: 600;
-  color: var(--mint-hell);
+  color: var(--accent);
 }
 
 .project-link {
-  color: var(--mint-hell);
+  color: var(--accent);
   text-decoration: none;
   border-bottom: 1px solid rgba(0, 229, 184, .35);
   padding-bottom: .2mm;
 }
 
-.project h3 {
-  margin: 0 0 4mm;
-  font-size: 21pt;
-}
-
-.project-desc {
+.project-desc,
+.project-role {
   font-size: 10.5pt;
   line-height: 1.55;
 }
 
 .project-role {
   margin-top: 3mm;
-  font-size: 10.5pt;
-  line-height: 1.55;
 }
 
 .project-desc b,
 .project-role b {
   font-weight: 600;
-  color: #faf9f6;
+  color: var(--text-strong);
 }
 
 .project-tech {
@@ -329,7 +313,7 @@ header .label {
   gap: 2mm;
   font-size: 9.5pt;
   font-weight: 500;
-  color: #faf9f6;
+  color: var(--text-strong);
 }
 
 .project-tech img {
@@ -342,42 +326,16 @@ header .label {
   gap: 4mm;
 }
 
-.project-media.multi {
-  grid-template-columns: 1fr 1fr;
-}
-
 .project-img {
-  display: flex;
-  align-items: center;
-  justify-content: center;
-  width: 100%;
-  height: 90mm;
-  border-radius: 3mm;
-  object-fit: cover;
-  background: rgba(124, 92, 255, .10);
-  font-size: 7pt;
-  letter-spacing: .16em;
-  text-transform: uppercase;
-  color: #a99cf0;
-}
-
-.project-media.multi .project-img {
-  height: 45mm;
-}
-
-.project-media.multi .project-img:first-child {
-  grid-column: 1 / -1;
-  height: 80mm;
-}
-
-img.project-img {
   display: block;
+  width: 100%;
   height: auto;
+  border-radius: 3mm;
   border: 1px solid rgba(255, 255, 255, .12);
   box-shadow: 0 2mm 6mm rgba(0, 0, 0, .35);
 }
 
-img.project-img.diagram {
+.project-img.diagram {
   background: transparent;
   border: 0;
   border-radius: 0;
@@ -396,12 +354,12 @@ img.project-img.diagram {
 }
 
 .diagram-title {
-  font-family: "Outfit", system-ui, sans-serif;
+  font-family: Outfit, sans-serif;
   font-size: 9pt;
   font-weight: 600;
   letter-spacing: .14em;
   text-transform: uppercase;
-  color: var(--mint-hell);
+  color: var(--accent);
 }
 
 .project-split {
@@ -430,8 +388,10 @@ img.project-img.diagram {
   gap: 6mm;
 }
 
-/* ===== Fußblock ===== */
-footer { margin-top: auto; }
+/* ===== Footer ===== */
+footer {
+  margin-top: auto;
+}
 
 footer hr {
   height: 2px;
@@ -452,7 +412,7 @@ footer hr {
   display: flex;
   align-items: center;
   gap: 2mm;
-  color: #faf9f6;
+  color: var(--text-strong);
   text-decoration: none;
 }
 

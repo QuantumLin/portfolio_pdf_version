@@ -9,7 +9,7 @@ A print-ready, 4-page portrait **DIN A4** portfolio built with plain HTML and CS
 | **1** | Cover with header, avatar, contact links, short **About** section, and grouped **Tech Stack** |
 | **2** | **Planet X & SPHEREx** (2026) — NASA Space Apps Challenge web tool (split text + screenshots) |
 | **3** | **Portfolio Website** (2026) — React & Tailwind CSS one-page web portfolio with GitHub Pages CI/CD |
-| **4** | **WrapupCreator** (2025) — Internal AI ticket summarization tool at Heidler Strichcode GmbH (architecture graphic) |
+| **4** | **WrapupCreator** (2025) — Internal AI ticket summarization tool at Heidler Strichcode GmbH (architecture & action pipeline diagrams) |
 
 ## Preview & Export to PDF
 
